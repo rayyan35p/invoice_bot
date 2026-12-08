@@ -1,0 +1,4 @@
+# Copy this file to keys.txt, paste your keys after the = signs, then save.
+# Never commit keys.txt: it's listed in .gitignore.
+DISCORD_TOKEN=paste-your-discord-bot-token-here
+ANTHROPIC_API_KEY=paste-your-claude-api-key-here

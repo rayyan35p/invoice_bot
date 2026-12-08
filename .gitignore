@@ -1,0 +1,25 @@
+# Secrets: copy keys.example.txt to keys.txt and fill it in
+keys.txt
+
+# Your real templates, with your bank and phone details (the repo has
+# template.example.xlsx and menu/template.example.png instead)
+template.xlsx
+menu/template.png
+
+# Customers' details and business records
+addresses.json
+output/
+examples/*
+!examples/README.md
+menu/menus/
+
+# Made on each computer
+.venv/
+.libreoffice-profile/
+__pycache__/
+*.pyc
+~$*
+
+# Old copies
+invoice_bot.previous.py
+menu/price_monthly.csv
