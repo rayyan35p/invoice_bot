@@ -1,0 +1,14 @@
+[Unit]
+Description=Invoice and menu Discord bot
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+WorkingDirectory=@BOT_DIR@
+ExecStart=@BOT_DIR@/.venv/bin/python invoice_bot.py
+Environment=PYTHONUNBUFFERED=1
+Restart=always
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target

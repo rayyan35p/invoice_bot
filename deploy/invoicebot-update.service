@@ -1,0 +1,7 @@
+[Unit]
+Description=Install a newer version of the invoice bot from GitHub
+After=network-online.target
+
+[Service]
+Type=oneshot
+ExecStart=/bin/bash @BOT_DIR@/deploy/update.sh

@@ -12,6 +12,10 @@ output/
 examples/*
 !examples/README.md
 menu/menus/
+# What the bot has learned, which it adds to as it goes
+menu/short_forms.txt
+# Menu fonts, including Leelawadee, a Windows font that can't be shared
+menu/fonts/
 
 # Made on each computer
 .venv/
